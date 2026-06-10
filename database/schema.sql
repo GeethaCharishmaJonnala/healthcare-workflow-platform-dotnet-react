@@ -1,0 +1,5 @@
+CREATE TABLE Patients (
+    Id INT PRIMARY KEY IDENTITY,
+    Name NVARCHAR(100),
+    Condition NVARCHAR(200)
+);

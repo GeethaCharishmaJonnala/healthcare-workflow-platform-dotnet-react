@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "AviYZN7p7fl+NfgAGv8CWNkQnHmbXdYjWhuhP1RpPvc=",
+  "Source": "Healthcare.Api",
+  "BasePath": "_content/Healthcare.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
